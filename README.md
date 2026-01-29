@@ -6,7 +6,7 @@ A simple AI chatbot powered by Groq's Llama 3.1 model, ready to deploy on Vercel
 
 ### Option 1: Deploy via GitHub (Recommended)
 
-1. Create a new GitHub repository
+1.  Create a new GitHub repository
 2. Upload these files to the repo
 3. Go to [vercel.com](https://vercel.com)
 4. Click "Add New" → "Project"
