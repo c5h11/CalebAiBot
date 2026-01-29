@@ -1,0 +1,10 @@
+{
+  "name": "ai-chatbot",
+  "version": "1.0.0",
+  "description": "Simple AI chatbot powered by Groq",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  }
+}
